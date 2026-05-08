@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 public class PlayerHP : MonoBehaviour
 {
 
@@ -28,6 +29,7 @@ public class PlayerHP : MonoBehaviour
     }
     void Die()
     {
+        SceneManager.LoadScene("GameOver");
         Debug.Log("ゲームオーバー");
         Destroy(gameObject);
     }

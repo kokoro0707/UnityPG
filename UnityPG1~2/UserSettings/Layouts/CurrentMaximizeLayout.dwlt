@@ -25,7 +25,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 112}
   m_MaxSize: {x: 32384, y: 16192}
   vertical: 0
-  controlID: 392
+  controlID: 2441
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -198,16 +198,17 @@ MonoBehaviour:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_Data: -18156
+      - m_Data: 36388
       m_LastClickedID:
-        m_Data: -18156
+        m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -1300
-      - m_Data: 45566
+      - m_Data: -47976
+      - m_Data: -45316
+      - m_Data: 61236
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: Main Camera
-        m_OriginalName: Main Camera
+        m_Name: 
+        m_OriginalName: 
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -215,10 +216,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_Data: 45548
+          m_Data: 0
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 0
+        m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 3}
@@ -253,7 +254,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 393
+  controlID: 2442
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -279,7 +280,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 394
+  controlID: 2443
   draggingID: 0
 --- !u!114 &7
 MonoBehaviour:
@@ -944,9 +945,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 0.11137829, y: 0.8855169, z: 5.623602}
+    m_Target: {x: 1.3245265, y: -0.9577496, z: 1.026035}
     speed: 2
-    m_Value: {x: 0.11137829, y: 0.8855169, z: 5.623602}
+    m_Value: {x: 1.3245265, y: -0.9577496, z: 1.026035}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 2
@@ -992,13 +993,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.30605915, y: 0.08396409, z: -0.027110018, w: -0.94791585}
+    m_Target: {x: -0.30866015, y: 0.011981519, z: -0.0038884312, w: -0.95108974}
     speed: 2
-    m_Value: {x: -0.30605888, y: 0.08396402, z: -0.027109995, w: -0.9479151}
+    m_Value: {x: -0.30865994, y: 0.011981511, z: -0.0038884284, w: -0.9510891}
   m_Size:
-    m_Target: 1.2869067
+    m_Target: 7.145618
     speed: 2
-    m_Value: 1.2869067
+    m_Value: 7.145618
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1133,7 +1134,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Prehab
+    - Assets/Script
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1143,21 +1144,21 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 16
   m_LastFolders:
-  - Assets/Prehab
+  - Assets/Script
   m_LastFoldersGridSize: 16
-  m_LastProjectPath: D:\UnityPG1~2\UnityPG1~2
+  m_LastProjectPath: C:\Users\student\Documents\UnityPG\UnityPG1~2
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: 46236
+    - m_Data: 61174
     m_LastClickedID:
-      m_Data: 46236
+      m_Data: 61174
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 45858
+    - m_Data: 61166
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1191,7 +1192,7 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 45858
+    - m_Data: 61166
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1220,8 +1221,8 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: -18156
-    m_LastClickedInstanceID: -18156
+    - m_Data: 36388
+    m_LastClickedInstanceID: 36388
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_Data: 75104
@@ -1229,8 +1230,8 @@ MonoBehaviour:
     - m_Data: 45006
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: EnemySpawner
-      m_OriginalName: EnemySpawner
+      m_Name: 
+      m_OriginalName: 
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
@@ -1238,10 +1239,10 @@ MonoBehaviour:
         width: 0
         height: 0
       m_UserData:
-        m_Data: 46432
+        m_Data: 0
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 0
+      m_OriginalEventType: 11
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
       m_ClientGUIView: {fileID: 10}

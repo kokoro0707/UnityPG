@@ -1,8 +1,7 @@
 using UnityEngine;
 public class EnemySpawner : MonoBehaviour
 {
-
-    public GameObject enemyPrefab;
+    public GameObject[] enemyPrefabs;
 
     [Header("ƒXƒ|[ƒ“ŠÔŠu")]
 
@@ -12,14 +11,14 @@ public class EnemySpawner : MonoBehaviour
 
     public float spawnRange = 10f;
 
+    public float spawnY = 0.5f;
+
     private float timer;
 
     void Update()
     {
 
         timer += Time.deltaTime;
-
-
 
         if (timer >= spawnInterval)
         {
@@ -35,11 +34,12 @@ public class EnemySpawner : MonoBehaviour
     void SpawnEnemy()
     {
 
-        Vector3 randomPos = new Vector3(Random.Range(-spawnRange, spawnRange), 0.5f,Random.Range(-spawnRange, spawnRange));
+        Vector3 randomPos = new Vector3(Random.Range(-spawnRange, spawnRange), spawnY,Random.Range(-spawnRange, spawnRange));
 
 
+        int index = Random.Range(0, enemyPrefabs.Length);
 
-        Instantiate(enemyPrefab, randomPos, Quaternion.identity);
+        Instantiate(enemyPrefabs[index], randomPos, Quaternion.identity);
 
     }
 
